@@ -1,0 +1,26 @@
+{
+  "name": "iphone-store-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for iPhone Store application",
+  "main": "src/main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "jest",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^5.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.1",
+    "date-fns": "^2.30.0",
+    "clsx": "^2.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.4",
+    "@testing-library/react": "^14.0.2",
+    "@vitejs/plugin-react": "^4.2.0"
+  }
+}
